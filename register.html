@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register | Food Truck</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <div class="logo">🚚 FoodTruck</div>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/dishes">Dishes</a>
+        <a href="/services">Services</a>
+        <a href="/contact">Contact</a>
+        <a href="/cart">Cart</a>
+        <a href="/login">Login</a>
+    </nav>
+</header>
+
+<section class="login-section">
+    <h2>Register New Account</h2>
+    {% if message %}
+        <p style="color:red;">{{ message }}</p>
+    {% endif %}
+    <form method="POST" action="/register">
+        <input type="text" name="username" placeholder="Choose a Username" required>
+        <input type="password" name="password" placeholder="Choose a Password" required>
+        <button type="submit" class="btn">Register</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 Food Truck | Chennai, TN | +91 98765 43210</p>
+</footer>
+
+</body>
+</html>

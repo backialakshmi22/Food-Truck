@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cart | Food Truck</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script defer src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+<body>
+
+<header>
+    <div class="logo">🚚 FoodTruck</div>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/dishes">Dishes</a>
+        <a href="/services">Services</a>
+        <a href="/contact">Contact</a>
+        <a href="/cart">Cart</a>
+        <a href="/login">Login</a>
+    </nav>
+</header>
+
+<section class="cart-section">
+    <h2>Your Cart</h2>
+    <div id="cartList"></div>
+</section>
+
+<footer>
+    <p>© 2025 Food Truck | Chennai, TN | +91 98765 43210</p>
+</footer>
+
+</body>
+</html>
+
